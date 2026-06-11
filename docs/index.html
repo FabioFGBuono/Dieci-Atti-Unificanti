@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="it" class="theme-github">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dieci-Atti-Unificanti</title>
+
+    <!-- tema GitHub -->
+    <style id="css-github">
+/**
+ * Minified by jsDelivr using clean-css v5.3.3.
+ * Original file: /npm/github-markdown-css@5.5.1/github-markdown-dark.css
+ *
+ * Do NOT use SRI with dynamically generated files! More information: https://www.jsdelivr.com/using-sri-with-dynamic-files
+ */
+html.theme-github .markdown-body {color-scheme:dark;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%;margin:0;color:#e6edf3;background-color:#0d1117;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji";font-size:16px;line-height:1.5;word-wrap:break-word}
+html.theme-github .markdown-body .octicon {display:inline-block;fill:currentColor;vertical-align:text-bottom}
+html.theme-github .markdown-body h1:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h2:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h3:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h4:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h5:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h6:hover .anchor .octicon-link:before {width:16px;height:16px;content:' ';display:inline-block;background-color:currentColor;-webkit-mask-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' version='1.1' aria-hidden='true'><path fill-rule='evenodd' d='M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z'></path></svg>");mask-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' version='1.1' aria-hidden='true'><path fill-rule='evenodd' d='M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z'></path></svg>")}
+html.theme-github .markdown-body details,
+html.theme-github .markdown-body figcaption,
+html.theme-github .markdown-body figure {display:block}
+html.theme-github .markdown-body summary {display:list-item}
+html.theme-github .markdown-body [hidden] {display:none!important}
+html.theme-github .markdown-body a {background-color:transparent;color:#2f81f7;text-decoration:none}
+html.theme-github .markdown-body abbr[title] {border-bottom:none;-webkit-text-decoration:underline dotted;text-decoration:underline dotted}
+html.theme-github .markdown-body b,
+html.theme-github .markdown-body strong {font-weight:600}
+html.theme-github .markdown-body dfn {font-style:italic}
+html.theme-github .markdown-body h1 {margin:.67em 0;font-weight:600;padding-bottom:.3em;font-size:2em;border-bottom:1px solid #21262d}
+html.theme-github .markdown-body mark {background-color:rgba(187,128,9,.15);color:#e6edf3}
+html.theme-github .markdown-body small {font-size:90%}
+html.theme-github .markdown-body sub,
+html.theme-github .markdown-body sup {font-size:75%;line-height:0;position:relative;vertical-align:baseline}
+html.theme-github .markdown-body sub {bottom:-.25em}
+html.theme-github .markdown-body sup {top:-.5em}
+html.theme-github .markdown-body img {border-style:none;max-width:100%;box-sizing:content-box;background-color:#0d1117}
+html.theme-github .markdown-body code,
+html.theme-github .markdown-body kbd,
+html.theme-github .markdown-body pre,
+html.theme-github .markdown-body samp {font-family:monospace;font-size:1em}
+html.theme-github .markdown-body figure {margin:1em 40px}
+html.theme-github .markdown-body hr {box-sizing:content-box;overflow:hidden;background:0 0;border-bottom:1px solid #21262d;height:.25em;padding:0;margin:24px 0;background-color:#30363d;border:0}
+html.theme-github .markdown-body input {font:inherit;margin:0;overflow:visible;font-family:inherit;font-size:inherit;line-height:inherit}
+html.theme-github .markdown-body [type=button],
+html.theme-github .markdown-body [type=reset],
+html.theme-github .markdown-body [type=submit] {-webkit-appearance:button;appearance:button}
+html.theme-github .markdown-body [type=checkbox],
+html.theme-github .markdown-body [type=radio] {box-sizing:border-box;padding:0}
+html.theme-github .markdown-body [type=number]::-webkit-inner-spin-button,
+html.theme-github .markdown-body [type=number]::-webkit-outer-spin-button {height:auto}
+html.theme-github .markdown-body [type=search]::-webkit-search-cancel-button,
+html.theme-github .markdown-body [type=search]::-webkit-search-decoration {-webkit-appearance:none;appearance:none}
+html.theme-github .markdown-body ::-webkit-input-placeholder {color:inherit;opacity:.54}
+html.theme-github .markdown-body ::-webkit-file-upload-button {-webkit-appearance:button;appearance:button;font:inherit}
+html.theme-github .markdown-body a:hover {text-decoration:underline}
+html.theme-github .markdown-body ::placeholder {color:#6e7681;opacity:1}
+html.theme-github .markdown-body hr::before {display:table;content:""}
+html.theme-github .markdown-body hr::after {display:table;clear:both;content:""}
+html.theme-github .markdown-body table {border-spacing:0;border-collapse:collapse;display:block;width:max-content;max-width:100%;overflow:auto}
+html.theme-github .markdown-body td,
+html.theme-github .markdown-body th {padding:0}
+html.theme-github .markdown-body details summary {cursor:pointer}
+html.theme-github .markdown-body details:not([open])>:not(summary) {display:none!important}
+html.theme-github .markdown-body [role=button]:focus,
+html.theme-github .markdown-body a:focus,
+html.theme-github .markdown-body input[type=checkbox]:focus,
+html.theme-github .markdown-body input[type=radio]:focus {outline:2px solid #2f81f7;outline-offset:-2px;box-shadow:none}
+html.theme-github .markdown-body [role=button]:focus:not(:focus-visible),
+html.theme-github .markdown-body a:focus:not(:focus-visible),
+html.theme-github .markdown-body input[type=checkbox]:focus:not(:focus-visible),
+html.theme-github .markdown-body input[type=radio]:focus:not(:focus-visible) {outline:solid 1px transparent}
+html.theme-github .markdown-body [role=button]:focus-visible,
+html.theme-github .markdown-body a:focus-visible,
+html.theme-github .markdown-body input[type=checkbox]:focus-visible,
+html.theme-github .markdown-body input[type=radio]:focus-visible {outline:2px solid #2f81f7;outline-offset:-2px;box-shadow:none}
+html.theme-github .markdown-body a:not([class]):focus,
+html.theme-github .markdown-body a:not([class]):focus-visible,
+html.theme-github .markdown-body input[type=checkbox]:focus,
+html.theme-github .markdown-body input[type=checkbox]:focus-visible,
+html.theme-github .markdown-body input[type=radio]:focus,
+html.theme-github .markdown-body input[type=radio]:focus-visible {outline-offset:0}
+html.theme-github .markdown-body kbd {display:inline-block;padding:3px 5px;font:11px ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;line-height:10px;color:#e6edf3;vertical-align:middle;background-color:#161b22;border:solid 1px rgba(110,118,129,.4);border-bottom-color:rgba(110,118,129,.4);border-radius:6px;box-shadow:inset 0 -1px 0 rgba(110,118,129,.4)}
+html.theme-github .markdown-body h1,
+html.theme-github .markdown-body h2,
+html.theme-github .markdown-body h3,
+html.theme-github .markdown-body h4,
+html.theme-github .markdown-body h5,
+html.theme-github .markdown-body h6 {margin-top:24px;margin-bottom:16px;font-weight:600;line-height:1.25}
+html.theme-github .markdown-body h2 {font-weight:600;padding-bottom:.3em;font-size:1.5em;border-bottom:1px solid #21262d}
+html.theme-github .markdown-body h3 {font-weight:600;font-size:1.25em}
+html.theme-github .markdown-body h4 {font-weight:600;font-size:1em}
+html.theme-github .markdown-body h5 {font-weight:600;font-size:.875em}
+html.theme-github .markdown-body h6 {font-weight:600;font-size:.85em;color:#848d97}
+html.theme-github .markdown-body p {margin-top:0;margin-bottom:10px}
+html.theme-github .markdown-body blockquote {margin:0;padding:0 1em;color:#848d97;border-left:.25em solid #30363d}
+html.theme-github .markdown-body ol,
+html.theme-github .markdown-body ul {margin-top:0;margin-bottom:0;padding-left:2em}
+html.theme-github .markdown-body ol ol,
+html.theme-github .markdown-body ul ol {list-style-type:lower-roman}
+html.theme-github .markdown-body ol ol ol,
+html.theme-github .markdown-body ol ul ol,
+html.theme-github .markdown-body ul ol ol,
+html.theme-github .markdown-body ul ul ol {list-style-type:lower-alpha}
+html.theme-github .markdown-body dd {margin-left:0}
+html.theme-github .markdown-body code,
+html.theme-github .markdown-body samp,
+html.theme-github .markdown-body tt {font-family:ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;font-size:12px}
+html.theme-github .markdown-body pre {margin-top:0;margin-bottom:0;font-family:ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;font-size:12px;word-wrap:normal}
+html.theme-github .markdown-body .octicon {display:inline-block;overflow:visible!important;vertical-align:text-bottom;fill:currentColor}
+html.theme-github .markdown-body input::-webkit-inner-spin-button,
+html.theme-github .markdown-body input::-webkit-outer-spin-button {margin:0;-webkit-appearance:none;appearance:none}
+html.theme-github .markdown-body .mr-2 {margin-right:8px!important}
+html.theme-github .markdown-body::before {display:table;content:""}
+html.theme-github .markdown-body::after {display:table;clear:both;content:""}
+html.theme-github .markdown-body>:first-child {margin-top:0!important}
+html.theme-github .markdown-body>:last-child {margin-bottom:0!important}
+html.theme-github .markdown-body a:not([href]) {color:inherit;text-decoration:none}
+html.theme-github .markdown-body .absent {color:#f85149}
+html.theme-github .markdown-body .anchor {float:left;padding-right:4px;margin-left:-20px;line-height:1}
+html.theme-github .markdown-body .anchor:focus {outline:0}
+html.theme-github .markdown-body blockquote,
+html.theme-github .markdown-body details,
+html.theme-github .markdown-body dl,
+html.theme-github .markdown-body ol,
+html.theme-github .markdown-body p,
+html.theme-github .markdown-body pre,
+html.theme-github .markdown-body table,
+html.theme-github .markdown-body ul {margin-top:0;margin-bottom:16px}
+html.theme-github .markdown-body blockquote>:first-child {margin-top:0}
+html.theme-github .markdown-body blockquote>:last-child {margin-bottom:0}
+html.theme-github .markdown-body h1 .octicon-link,
+html.theme-github .markdown-body h2 .octicon-link,
+html.theme-github .markdown-body h3 .octicon-link,
+html.theme-github .markdown-body h4 .octicon-link,
+html.theme-github .markdown-body h5 .octicon-link,
+html.theme-github .markdown-body h6 .octicon-link {color:#e6edf3;vertical-align:middle;visibility:hidden}
+html.theme-github .markdown-body h1:hover .anchor,
+html.theme-github .markdown-body h2:hover .anchor,
+html.theme-github .markdown-body h3:hover .anchor,
+html.theme-github .markdown-body h4:hover .anchor,
+html.theme-github .markdown-body h5:hover .anchor,
+html.theme-github .markdown-body h6:hover .anchor {text-decoration:none}
+html.theme-github .markdown-body h1:hover .anchor .octicon-link,
+html.theme-github .markdown-body h2:hover .anchor .octicon-link,
+html.theme-github .markdown-body h3:hover .anchor .octicon-link,
+html.theme-github .markdown-body h4:hover .anchor .octicon-link,
+html.theme-github .markdown-body h5:hover .anchor .octicon-link,
+html.theme-github .markdown-body h6:hover .anchor .octicon-link {visibility:visible}
+html.theme-github .markdown-body h1 code,
+html.theme-github .markdown-body h1 tt,
+html.theme-github .markdown-body h2 code,
+html.theme-github .markdown-body h2 tt,
+html.theme-github .markdown-body h3 code,
+html.theme-github .markdown-body h3 tt,
+html.theme-github .markdown-body h4 code,
+html.theme-github .markdown-body h4 tt,
+html.theme-github .markdown-body h5 code,
+html.theme-github .markdown-body h5 tt,
+html.theme-github .markdown-body h6 code,
+html.theme-github .markdown-body h6 tt {padding:0 .2em;font-size:inherit}
+html.theme-github .markdown-body summary h1,
+html.theme-github .markdown-body summary h2,
+html.theme-github .markdown-body summary h3,
+html.theme-github .markdown-body summary h4,
+html.theme-github .markdown-body summary h5,
+html.theme-github .markdown-body summary h6 {display:inline-block}
+html.theme-github .markdown-body summary h1 .anchor,
+html.theme-github .markdown-body summary h2 .anchor,
+html.theme-github .markdown-body summary h3 .anchor,
+html.theme-github .markdown-body summary h4 .anchor,
+html.theme-github .markdown-body summary h5 .anchor,
+html.theme-github .markdown-body summary h6 .anchor {margin-left:-40px}
+html.theme-github .markdown-body summary h1,
+html.theme-github .markdown-body summary h2 {padding-bottom:0;border-bottom:0}
+html.theme-github .markdown-body ol.no-list,
+html.theme-github .markdown-body ul.no-list {padding:0;list-style-type:none}
+html.theme-github .markdown-body ol[type="a s"] {list-style-type:lower-alpha}
+html.theme-github .markdown-body ol[type="A s"] {list-style-type:upper-alpha}
+html.theme-github .markdown-body ol[type="i s"] {list-style-type:lower-roman}
+html.theme-github .markdown-body ol[type="I s"] {list-style-type:upper-roman}
+html.theme-github .markdown-body ol[type="1"] {list-style-type:decimal}
+html.theme-github .markdown-body div>ol:not([type]) {list-style-type:decimal}
+html.theme-github .markdown-body ol ol,
+html.theme-github .markdown-body ol ul,
+html.theme-github .markdown-body ul ol,
+html.theme-github .markdown-body ul ul {margin-top:0;margin-bottom:0}
+html.theme-github .markdown-body li>p {margin-top:16px}
+html.theme-github .markdown-body li+li {margin-top:.25em}
+html.theme-github .markdown-body dl {padding:0}
+html.theme-github .markdown-body dl dt {padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:600}
+html.theme-github .markdown-body dl dd {padding:0 16px;margin-bottom:16px}
+html.theme-github .markdown-body table th {font-weight:600}
+html.theme-github .markdown-body table td,
+html.theme-github .markdown-body table th {padding:6px 13px;border:1px solid #30363d}
+html.theme-github .markdown-body table td>:last-child {margin-bottom:0}
+html.theme-github .markdown-body table tr {background-color:#0d1117;border-top:1px solid #21262d}
+html.theme-github .markdown-body table tr:nth-child(2n) {background-color:#161b22}
+html.theme-github .markdown-body table img {background-color:transparent}
+html.theme-github .markdown-body img[align=right] {padding-left:20px}
+html.theme-github .markdown-body img[align=left] {padding-right:20px}
+html.theme-github .markdown-body .emoji {max-width:none;vertical-align:text-top;background-color:transparent}
+html.theme-github .markdown-body span.frame {display:block;overflow:hidden}
+html.theme-github .markdown-body span.frame>span {display:block;float:left;width:auto;padding:7px;margin:13px 0 0;overflow:hidden;border:1px solid #30363d}
+html.theme-github .markdown-body span.frame span img {display:block;float:left}
+html.theme-github .markdown-body span.frame span span {display:block;padding:5px 0 0;clear:both;color:#e6edf3}
+html.theme-github .markdown-body span.align-center {display:block;overflow:hidden;clear:both}
+html.theme-github .markdown-body span.align-center>span {display:block;margin:13px auto 0;overflow:hidden;text-align:center}
+html.theme-github .markdown-body span.align-center span img {margin:0 auto;text-align:center}
+html.theme-github .markdown-body span.align-right {display:block;overflow:hidden;clear:both}
+html.theme-github .markdown-body span.align-right>span {display:block;margin:13px 0 0;overflow:hidden;text-align:right}
+html.theme-github .markdown-body span.align-right span img {margin:0;text-align:right}
+html.theme-github .markdown-body span.float-left {display:block;float:left;margin-right:13px;overflow:hidden}
+html.theme-github .markdown-body span.float-left span {margin:13px 0 0}
+html.theme-github .markdown-body span.float-right {display:block;float:right;margin-left:13px;overflow:hidden}
+html.theme-github .markdown-body span.float-right>span {display:block;margin:13px auto 0;overflow:hidden;text-align:right}
+html.theme-github .markdown-body code,
+html.theme-github .markdown-body tt {padding:.2em .4em;margin:0;font-size:85%;white-space:break-spaces;background-color:rgba(110,118,129,.4);border-radius:6px}
+html.theme-github .markdown-body code br,
+html.theme-github .markdown-body tt br {display:none}
+html.theme-github .markdown-body del code {text-decoration:inherit}
+html.theme-github .markdown-body samp {font-size:85%}
+html.theme-github .markdown-body pre code {font-size:100%}
+html.theme-github .markdown-body pre>code {padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}
+html.theme-github .markdown-body .highlight {margin-bottom:16px}
+html.theme-github .markdown-body .highlight pre {margin-bottom:0;word-break:normal}
+html.theme-github .markdown-body .highlight pre,
+html.theme-github .markdown-body pre {padding:16px;overflow:auto;font-size:85%;line-height:1.45;color:#e6edf3;background-color:#161b22;border-radius:6px}
+html.theme-github .markdown-body pre code,
+html.theme-github .markdown-body pre tt {display:inline;max-width:auto;padding:0;margin:0;overflow:visible;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}
+html.theme-github .markdown-body .csv-data td,
+html.theme-github .markdown-body .csv-data th {padding:5px;overflow:hidden;font-size:12px;line-height:1;text-align:left;white-space:nowrap}
+html.theme-github .markdown-body .csv-data .blob-num {padding:10px 8px 9px;text-align:right;background:#0d1117;border:0}
+html.theme-github .markdown-body .csv-data tr {border-top:0}
+html.theme-github .markdown-body .csv-data th {font-weight:600;background:#161b22;border-top:0}
+html.theme-github .markdown-body [data-footnote-ref]::before {content:"["}
+html.theme-github .markdown-body [data-footnote-ref]::after {content:"]"}
+html.theme-github .markdown-body .footnotes {font-size:12px;color:#848d97;border-top:1px solid #30363d}
+html.theme-github .markdown-body .footnotes ol {padding-left:16px}
+html.theme-github .markdown-body .footnotes ol ul {display:inline-block;padding-left:16px;margin-top:16px}
+html.theme-github .markdown-body .footnotes li {position:relative}
+html.theme-github .markdown-body .footnotes li:target::before {position:absolute;top:-8px;right:-8px;bottom:-8px;left:-24px;pointer-events:none;content:"";border:2px solid #1f6feb;border-radius:6px}
+html.theme-github .markdown-body .footnotes li:target {color:#e6edf3}
+html.theme-github .markdown-body .footnotes .data-footnote-backref g-emoji {font-family:monospace}
+html.theme-github .markdown-body .pl-c {color:#8b949e}
+html.theme-github .markdown-body .pl-c1,
+html.theme-github .markdown-body .pl-s .pl-v {color:#79c0ff}
+html.theme-github .markdown-body .pl-e,
+html.theme-github .markdown-body .pl-en {color:#d2a8ff}
+html.theme-github .markdown-body .pl-s .pl-s1,
+html.theme-github .markdown-body .pl-smi {color:#c9d1d9}
+html.theme-github .markdown-body .pl-ent {color:#7ee787}
+html.theme-github .markdown-body .pl-k {color:#ff7b72}
+html.theme-github .markdown-body .pl-pds,
+html.theme-github .markdown-body .pl-s,
+html.theme-github .markdown-body .pl-s .pl-pse .pl-s1,
+html.theme-github .markdown-body .pl-sr,
+html.theme-github .markdown-body .pl-sr .pl-cce,
+html.theme-github .markdown-body .pl-sr .pl-sra,
+html.theme-github .markdown-body .pl-sr .pl-sre {color:#a5d6ff}
+html.theme-github .markdown-body .pl-smw,
+html.theme-github .markdown-body .pl-v {color:#ffa657}
+html.theme-github .markdown-body .pl-bu {color:#f85149}
+html.theme-github .markdown-body .pl-ii {color:#f0f6fc;background-color:#8e1519}
+html.theme-github .markdown-body .pl-c2 {color:#f0f6fc;background-color:#b62324}
+html.theme-github .markdown-body .pl-sr .pl-cce {font-weight:700;color:#7ee787}
+html.theme-github .markdown-body .pl-ml {color:#f2cc60}
+html.theme-github .markdown-body .pl-mh,
+html.theme-github .markdown-body .pl-mh .pl-en,
+html.theme-github .markdown-body .pl-ms {font-weight:700;color:#1f6feb}
+html.theme-github .markdown-body .pl-mi {font-style:italic;color:#c9d1d9}
+html.theme-github .markdown-body .pl-mb {font-weight:700;color:#c9d1d9}
+html.theme-github .markdown-body .pl-md {color:#ffdcd7;background-color:#67060c}
+html.theme-github .markdown-body .pl-mi1 {color:#aff5b4;background-color:#033a16}
+html.theme-github .markdown-body .pl-mc {color:#ffdfb6;background-color:#5a1e02}
+html.theme-github .markdown-body .pl-mi2 {color:#c9d1d9;background-color:#1158c7}
+html.theme-github .markdown-body .pl-mdr {font-weight:700;color:#d2a8ff}
+html.theme-github .markdown-body .pl-ba {color:#8b949e}
+html.theme-github .markdown-body .pl-sg {color:#484f58}
+html.theme-github .markdown-body .pl-corl {text-decoration:underline;color:#a5d6ff}
+html.theme-github .markdown-body g-emoji {display:inline-block;min-width:1ch;font-family:"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";font-size:1em;font-style:normal!important;font-weight:400;line-height:1;vertical-align:-.075em}
+html.theme-github .markdown-body g-emoji img {width:1em;height:1em}
+html.theme-github .markdown-body .task-list-item {list-style-type:none}
+html.theme-github .markdown-body .task-list-item label {font-weight:400}
+html.theme-github .markdown-body .task-list-item.enabled label {cursor:pointer}
+html.theme-github .markdown-body .task-list-item+.task-list-item {margin-top:4px}
+html.theme-github .markdown-body .task-list-item .handle {display:none}
+html.theme-github .markdown-body .task-list-item-checkbox {margin:0 .2em .25em -1.4em;vertical-align:middle}
+html.theme-github .markdown-body .contains-task-list:dir(rtl) .task-list-item-checkbox {margin:0 -1.6em .25em .2em}
+html.theme-github .markdown-body .contains-task-list {position:relative}
+html.theme-github .markdown-body .contains-task-list:focus-within .task-list-item-convert-container,
+html.theme-github .markdown-body .contains-task-list:hover .task-list-item-convert-container {display:block;width:auto;height:24px;overflow:visible;clip:auto}
+html.theme-github .markdown-body ::-webkit-calendar-picker-indicator {filter:invert(50%)}
+html.theme-github .markdown-body .markdown-alert {padding:8px 16px;margin-bottom:16px;color:inherit;border-left:.25em solid #30363d}
+html.theme-github .markdown-body .markdown-alert>:first-child {margin-top:0}
+html.theme-github .markdown-body .markdown-alert>:last-child {margin-bottom:0}
+html.theme-github .markdown-body .markdown-alert .markdown-alert-title {display:flex;font-weight:500;align-items:center;line-height:1}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-note {border-left-color:#1f6feb}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-note .markdown-alert-title {color:#2f81f7}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-important {border-left-color:#8957e5}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-important .markdown-alert-title {color:#a371f7}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-warning {border-left-color:#9e6a03}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-warning .markdown-alert-title {color:#d29922}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-tip {border-left-color:#238636}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-tip .markdown-alert-title {color:#3fb950}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-caution {border-left-color:#da3633}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-caution .markdown-alert-title {color:#f85149}
+
+/*# sourceMappingURL=/sm/6363502be14987472cbedf7d05639ef708ff569c1427348acf1bb6ea28139101.map */
+
+        html.theme-github body { background:#0d1117; color:#c9d1d9; padding:32px 16px; }
+
+        html.theme-github .page-wrap { max-width:960px; margin:0 auto; }
+
+        html.theme-github .repo-header { border-bottom:1px solid #30363d; padding-bottom:24px; margin-bottom:32px; }
+
+        html.theme-github .repo-header h1 { font-size:1.8em; margin:0 0 8px; }
+
+        html.theme-github .repo-header h1 a { color:#58a6ff; text-decoration:none; }
+
+        html.theme-github .repo-header h1 a:hover { text-decoration:underline; }
+
+        html.theme-github .repo-header p { color:#8b949e; margin:4px 0; }
+
+        html.theme-github .repo-meta { font-size:.9em; color:#8b949e; margin-top:8px; }
+
+        html.theme-github .markdown-body img { max-width:100%; height:auto; border-radius:6px; }
+
+        html.theme-github .markdown-body p img { display:inline; vertical-align:middle; margin:0 2px; }
+
+        html.theme-github .badges {
+            display:flex; flex-direction:row; flex-wrap:wrap;
+            align-items:center; justify-content:flex-start;
+            gap:6px; margin:12px 0;
+        }
+
+        html.theme-github .markdown-body .badges img,
+html.theme-github .badges img {
+            height:22px; width:auto; display:inline-block !important;
+            vertical-align:middle; margin:0; border-radius:2px;
+        }
+
+        html.theme-github .file-list { background:#161b22; border:1px solid #30363d; border-radius:6px;
+            padding:16px; margin:24px 0; }
+
+        html.theme-github .file-list h3 { margin:0 0 12px; }
+
+        html.theme-github .file-list ul { list-style:none; padding:0; margin:0; }
+
+        html.theme-github .file-list li { padding:6px 0; border-bottom:1px solid #21262d; font-size:.95em; }
+
+        html.theme-github .file-list li:last-child { border-bottom:none; }
+
+        html.theme-github .file-icon { margin-right:6px; }
+
+        html.theme-github input[type="checkbox"] { margin-right:6px; accent-color:#238636; }
+
+        html.theme-github a[href$=".pdf"]::after { content:" 📕"; font-size:.8em; }
+
+        html.theme-github #hero-avatar { display:none; }
+
+        html.theme-github footer { color:#8b949e; font-size:.85em; margin-top:48px;
+            padding-top:16px; border-top:1px solid #21262d; text-align:center; }
+
+        
+    </style>
+
+    <!-- tema Custom -->
+    <style id="css-custom">
+
+        html.theme-custom {
+            --bg:#0a0e27; --bg-secondary:#111d3d; --fg:#f0f4ff;
+            --fg-secondary:#b8c5d6; --muted:#7a8fa3; --accent:#6eb3ff;
+            --accent-dark:#4a9eff; --border:#1e2d47;
+            --success:#4ade80; --warning:#fbbf24;
+        }
+
+        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+        html.theme-custom body {
+            font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+                         "Helvetica Neue",Arial,sans-serif;
+            line-height:1.7; color:var(--fg);
+            background:linear-gradient(135deg,var(--bg) 0%,#0f1835 100%);
+            padding:48px 32px; max-width:900px; margin:0 auto; min-height:100vh;
+        }
+
+        html.theme-custom body::before {
+            content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+            background:linear-gradient(135deg,
+                rgba(110,179,255,0.20) 0%,rgba(110,179,255,0.10) 25%,
+                rgba(10,14,39,0.65) 70%,rgba(10,14,39,0.85) 100%);
+            mix-blend-mode:multiply; filter:blur(14px) contrast(1.02); opacity:0.98;
+        }
+
+        html.theme-custom body::after {
+            content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+            background-image:linear-gradient(transparent 50%,rgba(255,255,255,0.01) 50%);
+            background-size:100% 6px; mix-blend-mode:soft-light; opacity:0.6;
+        }
+
+        html.theme-custom body > * { position:relative; z-index:1; }
+
+        html.theme-custom .diag-accent::before {
+            content:""; position:fixed; inset:-20% -40% -20% -40%;
+            transform:rotate(-12deg); z-index:0; pointer-events:none;
+            background:linear-gradient(90deg,rgba(110,179,255,0.22),
+                rgba(110,179,255,0.08) 40%,rgba(10,14,39,0.65) 100%);
+            filter:blur(18px); mix-blend-mode:overlay; opacity:0.98;
+        }
+
+        html.theme-custom .hero { display:flex; align-items:center; justify-content:center;
+                gap:20px; margin-bottom:24px; }
+
+        html.theme-custom .avatar-round { display:block; border-radius:50%; object-fit:cover;
+            border:4px solid rgba(255,255,255,0.06);
+            box-shadow:0 8px 24px rgba(10,14,39,0.6),0 2px 6px rgba(110,179,255,0.08); }
+
+        html.theme-custom .hero-avatar { width:160px; height:160px;
+            border:5px solid rgba(110,179,255,0.12);
+            transition:transform 0.25s ease,box-shadow 0.25s ease; }
+
+        html.theme-custom .hero-avatar:hover { transform:translateY(-6px) scale(1.02);
+            box-shadow:0 18px 40px rgba(16,24,48,0.6); }
+
+        html.theme-custom h1 { font-size:2.4rem; line-height:1.2; margin-bottom:24px;
+            background:linear-gradient(135deg,var(--fg) 0%,var(--accent) 100%);
+            -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+            background-clip:text; font-weight:800; letter-spacing:-0.5px; }
+
+        html.theme-custom h2 { font-size:1.8rem; margin-top:32px; margin-bottom:16px;
+            color:var(--accent); font-weight:700; letter-spacing:-0.3px;
+            text-shadow:-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,2px 2px 0 #000; }
+
+        html.theme-custom h3 { font-size:1.3rem; margin:28px 0 12px; color:var(--fg); font-weight:700; }
+
+        html.theme-custom h4,
+html.theme-custom h5,
+html.theme-custom h6 { margin:20px 0 10px; color:var(--fg-secondary); font-weight:600; }
+
+        html.theme-custom p { margin-bottom:16px; color:var(--fg-secondary); font-size:1.05rem; }
+
+        html.theme-custom strong { color:var(--fg); font-weight:700; }
+
+        html.theme-custom em { color:var(--fg-secondary); font-style:italic; }
+
+        html.theme-custom a { color:var(--accent); text-decoration:none; transition:color 0.3s ease; }
+
+        html.theme-custom a:hover { color:var(--fg); }
+
+        /* Immagini contenuto: block centrate */
+        html.theme-custom article img { max-width:100%; height:auto; border-radius:6px;
+            display:block; margin:16px auto; }
+
+        /* Immagini inline dentro un paragrafo di testo */
+        html.theme-custom article p img { display:inline-block; vertical-align:middle; margin:0 2px; }
+
+        /* Badge: riga flex allineata a sinistra, DOPO article img per specificità */
+        html.theme-custom .badges {
+            display:flex;
+            flex-direction:row;
+            flex-wrap:wrap;
+            align-items:center;
+            justify-content:flex-start;
+            gap:6px;
+            margin:12px 0;
+        }
+
+        /* Specificità (0,0,2,1) batte sia article img (0,0,0,2) che .badges img (0,0,1,1) */
+        html.theme-custom article .badges img,
+html.theme-custom .badges img {
+            height:22px;
+            width:auto;
+            display:inline-block !important;
+            vertical-align:middle;
+            margin:0;
+            border-radius:3px;
+            filter:drop-shadow(0 1px 3px rgba(0,0,0,0.25));
+            transition:transform 0.22s cubic-bezier(.2,.9,.3,1), filter 0.22s;
+            transform-origin:center;
+        }
+
+        html.theme-custom article .badges img:hover,
+html.theme-custom .badges img:hover {
+            transform:translateY(-3px) scale(1.05);
+            filter:drop-shadow(0 6px 12px rgba(110,179,255,0.22));
+        }
+
+        html.theme-custom ul,
+html.theme-custom ol { margin:16px 0 16px 24px; }
+
+        html.theme-custom li { margin-bottom:10px; color:var(--fg-secondary); }
+
+        html.theme-custom blockquote { font-style:italic; color:var(--muted);
+            border-left:4px solid var(--accent); padding:16px 20px;
+            background:rgba(110,179,255,0.08); border-radius:4px; margin:20px 0; }
+
+        html.theme-custom hr { border:0; border-top:2px solid var(--border); margin:40px 0; opacity:0.6; }
+
+        html.theme-custom table { width:100%; border-collapse:collapse; margin:24px 0;
+            border-radius:9px; overflow:hidden; background:var(--bg-secondary);
+            box-shadow:9px 22px 22px rgba(0,0,0,0.3); border:3px solid var(--accent); }
+
+        html.theme-custom thead { background:linear-gradient(90deg,
+            rgba(110,179,255,0.15) 0%,rgba(110,179,255,0.05) 100%); }
+
+        html.theme-custom th { padding:16px 12px; color:var(--accent); font-weight:700; text-align:left;
+            border-bottom:2px solid var(--border); font-size:0.95rem;
+            text-transform:uppercase; letter-spacing:0.5px; }
+
+        html.theme-custom td { padding:14px 12px; border-bottom:1px solid var(--border);
+            color:var(--fg-secondary); font-size:0.95rem; }
+
+        html.theme-custom tbody tr:hover { background:rgba(110,179,255,0.1); transition:background 0.2s ease; }
+
+        html.theme-custom tbody tr:last-child td { border-bottom:none; }
+
+        html.theme-custom code { font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+            font-size:0.9em; background:rgba(110,179,255,0.12);
+            border:1px solid rgba(110,179,255,0.2); border-radius:5px;
+            padding:0.2em 0.45em; color:var(--accent); }
+
+        html.theme-custom pre { background:#0b111e; border:1px solid var(--border); border-radius:8px;
+            padding:16px; overflow:auto; margin:16px 0; line-height:1.5; }
+
+        html.theme-custom pre code { background:transparent; border:none; padding:0;
+            color:#e6eef8; font-size:0.88rem; }
+
+        html.theme-custom input[type="checkbox"] { margin-right:6px; accent-color:var(--accent); }
+
+        html.theme-custom a[href$=".pdf"]::after { content:" 📕"; font-size:.8em; }
+
+        html.theme-custom .file-list { background:var(--bg-secondary); border:1px solid var(--border);
+            border-radius:8px; padding:16px; margin:24px 0; }
+
+        html.theme-custom .file-list h3 { margin:0 0 12px; }
+
+        html.theme-custom .file-list ul { list-style:none; padding:0; margin:0; }
+
+        html.theme-custom .file-list li { padding:6px 0; border-bottom:1px solid var(--border); font-size:.95em; }
+
+        html.theme-custom .file-list li:last-child { border-bottom:none; }
+
+        html.theme-custom .file-icon { margin-right:6px; }
+
+        html.theme-custom footer { margin-top:40px; color:var(--muted); font-size:0.95rem;
+            padding-top:20px; border-top:2px solid var(--border); text-align:center; }
+
+        @media (max-width:768px) {
+
+            html.theme-custom body { padding:32px 16px; }
+
+            html.theme-custom h1 { font-size:1.8rem; }
+
+            html.theme-custom h2 { font-size:1.4rem; }
+
+            html.theme-custom table { font-size:0.9rem; }
+
+            html.theme-custom td,
+html.theme-custom th { padding:10px 8px; }
+
+            html.theme-custom .hero { flex-direction:column; gap:12px; }
+
+            html.theme-custom .hero-avatar { width:100px; height:100px; }
+
+        
+}
+
+        
+    </style>
+
+    <!-- condiviso: highlighting + toggle button + transizioni -->
+    <style id="css-shared">
+
+/* --- syntax highlighting (condiviso) --- */
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #49483e }
+.highlight { background: #272822; color: #F8F8F2 }
+.highlight .c { color: #959077 } /* Comment */
+.highlight .err { color: #ED007E; background-color: #1E0010 } /* Error */
+.highlight .esc { color: #F8F8F2 } /* Escape */
+.highlight .g { color: #F8F8F2 } /* Generic */
+.highlight .k { color: #66D9EF } /* Keyword */
+.highlight .l { color: #AE81FF } /* Literal */
+.highlight .n { color: #F8F8F2 } /* Name */
+.highlight .o { color: #FF4689 } /* Operator */
+.highlight .x { color: #F8F8F2 } /* Other */
+.highlight .p { color: #F8F8F2 } /* Punctuation */
+.highlight .ch { color: #959077 } /* Comment.Hashbang */
+.highlight .cm { color: #959077 } /* Comment.Multiline */
+.highlight .cp { color: #959077 } /* Comment.Preproc */
+.highlight .cpf { color: #959077 } /* Comment.PreprocFile */
+.highlight .c1 { color: #959077 } /* Comment.Single */
+.highlight .cs { color: #959077 } /* Comment.Special */
+.highlight .gd { color: #FF4689 } /* Generic.Deleted */
+.highlight .ge { color: #F8F8F2; font-style: italic } /* Generic.Emph */
+.highlight .ges { color: #F8F8F2; font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F8F8F2 } /* Generic.Error */
+.highlight .gh { color: #F8F8F2 } /* Generic.Heading */
+.highlight .gi { color: #A6E22E } /* Generic.Inserted */
+.highlight .go { color: #66D9EF } /* Generic.Output */
+.highlight .gp { color: #FF4689; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { color: #F8F8F2; font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #959077 } /* Generic.Subheading */
+.highlight .gt { color: #F8F8F2 } /* Generic.Traceback */
+.highlight .kc { color: #66D9EF } /* Keyword.Constant */
+.highlight .kd { color: #66D9EF } /* Keyword.Declaration */
+.highlight .kn { color: #FF4689 } /* Keyword.Namespace */
+.highlight .kp { color: #66D9EF } /* Keyword.Pseudo */
+.highlight .kr { color: #66D9EF } /* Keyword.Reserved */
+.highlight .kt { color: #66D9EF } /* Keyword.Type */
+.highlight .ld { color: #E6DB74 } /* Literal.Date */
+.highlight .m { color: #AE81FF } /* Literal.Number */
+.highlight .s { color: #E6DB74 } /* Literal.String */
+.highlight .na { color: #A6E22E } /* Name.Attribute */
+.highlight .nb { color: #F8F8F2 } /* Name.Builtin */
+.highlight .nc { color: #A6E22E } /* Name.Class */
+.highlight .no { color: #66D9EF } /* Name.Constant */
+.highlight .nd { color: #A6E22E } /* Name.Decorator */
+.highlight .ni { color: #F8F8F2 } /* Name.Entity */
+.highlight .ne { color: #A6E22E } /* Name.Exception */
+.highlight .nf { color: #A6E22E } /* Name.Function */
+.highlight .nl { color: #F8F8F2 } /* Name.Label */
+.highlight .nn { color: #F8F8F2 } /* Name.Namespace */
+.highlight .nx { color: #A6E22E } /* Name.Other */
+.highlight .py { color: #F8F8F2 } /* Name.Property */
+.highlight .nt { color: #FF4689 } /* Name.Tag */
+.highlight .nv { color: #F8F8F2 } /* Name.Variable */
+.highlight .ow { color: #FF4689 } /* Operator.Word */
+.highlight .pm { color: #F8F8F2 } /* Punctuation.Marker */
+.highlight .w { color: #F8F8F2 } /* Text.Whitespace */
+.highlight .mb { color: #AE81FF } /* Literal.Number.Bin */
+.highlight .mf { color: #AE81FF } /* Literal.Number.Float */
+.highlight .mh { color: #AE81FF } /* Literal.Number.Hex */
+.highlight .mi { color: #AE81FF } /* Literal.Number.Integer */
+.highlight .mo { color: #AE81FF } /* Literal.Number.Oct */
+.highlight .sa { color: #E6DB74 } /* Literal.String.Affix */
+.highlight .sb { color: #E6DB74 } /* Literal.String.Backtick */
+.highlight .sc { color: #E6DB74 } /* Literal.String.Char */
+.highlight .dl { color: #E6DB74 } /* Literal.String.Delimiter */
+.highlight .sd { color: #E6DB74 } /* Literal.String.Doc */
+.highlight .s2 { color: #E6DB74 } /* Literal.String.Double */
+.highlight .se { color: #AE81FF } /* Literal.String.Escape */
+.highlight .sh { color: #E6DB74 } /* Literal.String.Heredoc */
+.highlight .si { color: #E6DB74 } /* Literal.String.Interpol */
+.highlight .sx { color: #E6DB74 } /* Literal.String.Other */
+.highlight .sr { color: #E6DB74 } /* Literal.String.Regex */
+.highlight .s1 { color: #E6DB74 } /* Literal.String.Single */
+.highlight .ss { color: #E6DB74 } /* Literal.String.Symbol */
+.highlight .bp { color: #F8F8F2 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #A6E22E } /* Name.Function.Magic */
+.highlight .vc { color: #F8F8F2 } /* Name.Variable.Class */
+.highlight .vg { color: #F8F8F2 } /* Name.Variable.Global */
+.highlight .vi { color: #F8F8F2 } /* Name.Variable.Instance */
+.highlight .vm { color: #F8F8F2 } /* Name.Variable.Magic */
+.highlight .il { color: #AE81FF } /* Literal.Number.Integer.Long */
+
+/* --- pulsante toggle --- */
+
+        #theme-toggle {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.12);
+            background: rgba(15,20,40,0.78);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            color: #a0b8d0;
+            font-size: 17px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: transform 0.18s ease, background 0.18s ease,
+                        box-shadow 0.18s ease, color 0.18s ease;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.45);
+            padding: 0;
+            line-height: 1;
+            user-select: none;
+            outline: none;
+        }
+        #theme-toggle:hover {
+            transform: scale(1.13);
+            background: rgba(30,40,70,0.92);
+            box-shadow: 0 4px 22px rgba(110,179,255,0.28);
+            color: #6eb3ff;
+            border-color: rgba(110,179,255,0.35);
+        }
+        #theme-toggle:active { transform: scale(0.93); }
+        #theme-toggle::after {
+            content: attr(title);
+            position: absolute;
+            right: calc(100% + 10px);
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(10,14,39,0.92);
+            color: #b8c5d6;
+            font-size: 12px;
+            white-space: nowrap;
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid rgba(110,179,255,0.18);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.15s ease;
+        }
+        #theme-toggle:hover::after { opacity: 1; }
+        
+
+/* --- transizione body al cambio tema --- */
+body {
+    transition: background 0.35s ease, color 0.25s ease;
+}
+article, article * {
+    transition: color 0.25s ease, background-color 0.25s ease,
+                border-color 0.25s ease;
+}
+
+    </style>
+
+    <!-- Anti-flash: imposta solo html.className prima del paint -->
+    <script>(function(){var t=localStorage.getItem('gh-readme-theme')||'github';document.documentElement.className='theme-'+t;})();</script>
+
+    
+</head>
+<body>
+    <div class="hero" id="hero-avatar" style="display:none">
+  <img src="assets/images/avatar.jpg" alt="Avatar FabioFGBuono" class="avatar-round hero-avatar" loading="lazy" width="160" height="160">
+</div>
+    <div class="page-wrap">
+        
+        <article class="markdown-body">
+<h1 id="skolem-herbrand-e-montanari-in-dieci-atti">🎭 Skolem, Herbrand e Montanari in Dieci Atti</h1>
+<div class="badges"><img alt="Brainfood" src="https://img.shields.io/badge/Brainfood-serve%20hot-ff5989?style=flat-square"/>
+<img alt="Kolemödelöv" src="https://img.shields.io/badge/Kolem%C3%B6del%C3%B6v-al%20sugo%20di%20Unificazione-ff6f61?style=flat-square"/>
+<img alt="Spice" src="https://img.shields.io/badge/Spice-Level%20%F0%9F%8D%B0-🔥🔥-ff4500?style=flat-square"/></div>
+<p><em>Un piatto storico-algoritmico tra Skolem e Montanari unificato a vapore</em></p>
+<h2 id="prologo">Prologo</h2>
+<p>La vita è strana, come disse Shakespeare, <strong>"All the world's a stage, and all the men and women merely players"</strong>, e a volte il nostro ruolo è quello di trovarci davanti a un problema che sembra così banale da risultare quasi offensivo nella sua semplicità. Due espressioni logiche che contengono termini e quantificatori e una montagna di altri dettagli sintattici e semantici che insieme ci chiedono se possiamo rendere queste due espressioni identiche sostituendo le variabili con termini concreti, e nel caso, quali sono le sostituzioni specifiche che devi applicare per ottenere questo risultato di unificazione che, una volta raggiunto, ti permette di procedere con il resto della tua computazione logica, il tuo programma Prolog, il tuo type checker, o qualunque cosa tu stia cercando di fare con queste due formule che ti osservano con aria di sfida dalla pagina? Bene, questo è il problema dell'<strong>unificazione</strong>, ed il tipo di cosa che gli informatici degli anni '70 hanno deciso di affrontare non perché fosse particolarmente affascinante come argomento di conversazione ai cocktail party, ma perché era <em>fondamentale</em> per fare funzionare effettivamente la logica computazionale in modo che non richiedesse migliaia di anni per risolvere persino i problemi più banali.</p>
+<p>In questo nostro universo a questo punto entra <strong>Ugo Montanari</strong>, un ricercatore italiano che ha avuto la genialità per descrivere un algoritmo che potremmo chiamare, senza esagerare, una delle colonne portanti della programmazione logica moderna, un algoritmo che prende due termini e determina se esiste una sostituzione (una <em>unificazione</em>) che li rende identici, e se tale sostituzione esiste, l'algoritmo la trova in modo relativamente poco costoso dal punto di vista computazionale. Ma eccoci qui, con questo algoritmo di Montanari tra le mani, e ci chiediamo (perché è naturale chiedersi queste cose), come è possibile che questa procedura meccanica, passo dopo passo, riesca a fare quello che fa? Come è possibile che, data la complessità ricorsiva della struttura dei termini logici, riesca comunque a dare con una risposta corretta e soprattutto computabile in tempo polinomiale? La risposta, mio caro lettore, che forse stai iniziando a sentire le prime avvisaglie di un'emicrania intellettuale, risiede in un uomo chiamato <strong>Thoralf Skolem</strong>, un logico norvegese che ha vissuto all'inizio del ventesimo secolo e che ha avuto un'idea così potente nella sua semplicità e così radicale nelle sue conseguenze, che ancora oggi, la sua idea continua a permeare ogni angolo dalla logica computazionale alla verifica formale di programmi, e di praticamente qualsiasi cosa che coinvolga il tentativo di farsi capire da una macchina utilizzando il linguaggio della logica matematica. Quindi, anzichè iniziare dal principio (cosa che faresti in un libro di testo noioso), cominciamo dal presente, dall'algoritmo di Montanari che stai già usando senza nemmeno rendertene conto, ogni volta che un type checker inferisce il tipo di una funzione che hai scritto senza annotare esplicitamente, ogni volta che una machine learning library tenta di unificare i tensori che hai passato con quelli che la funzione si aspetta, e da lì faremo un salto temporale indietro per scoprire esattamente quale genere di magia Skolem ha realizzato che rende tutto questo possibile.</p>
+<h2 id="interludio-segreto">Interludio segreto</h2>
+<p>Prima di addentrarci nell'algoritmo di Montanari, una curiosità storica che suona quasi paradossale ma che è vera e documentata, Georg Cantor dimostrò che esistono insiemi non numerabili, ma quando la logica del primo ordine venne studiata più a fondo, emerse un risultato che oggi chiamiamo <em>Paradosso di Skolem</em>. In pratica il teorema di Löwenheim–Skolem implica che, se una teoria del primo ordine è soddisfacibile, allora ha anche un modello numerabile, quindi una teoria che dimostra l’esistenza di insiemi più grandi dei naturali può comunque avere un modello che, dall’esterno, è numerabile. Questo cortocircuito è una rivelazione sulla relatività della nozione di cardinalità all’interno dei modelli. E per chiarire la struttura delle formule coinvolte in questi ragionamenti, Skolem introdusse la trasformazione che oggi porta il suo nome. Lo fece non per costruire algoritmi, i computer e i dimostratori automatici sarebbero arrivati decenni dopo, ma per rendere più trasparente la forma delle formule e per analizzare meglio i modelli che il teorema metteva in luce.</p>
+<p>Non è una cosa nuova che un'idea nata per risolvere un problema di fondamenti della matematica finisca per essere usata altrove come qui è servita per meccanizzare l'idea di ragionamento, qualcuno la chiama serendipità, altri fortuna. Quindi se Cantor ha stabilito che esistono infiniti di diversa grandezza, fu Skolem, studiando le conseguenze modellistiche di quel quadro, a fornire lo strumento che, molti anni dopo, si sarebbe rivelato indispensabile per la logica computazionale.</p>
+<h2 id="atto-primo-lalgoritmo-di-montanari">Atto Primo: L'Algoritmo di Montanari</h2>
+<p>L'algoritmo di Montanari è fondamentalmente una procedura che risolve un insieme di <em>equazioni fra termini</em>, dove ogni termine è costruito ricorsivamente e l'obiettivo è determinare se esiste un'assegnazione di valori alle variabili (una <em>sostituzione</em>) che rende tutte le equazioni simultaneamente vere. Questo che significa che se hai un'equazione come <code>f(X, g(Y)) = f(a, g(b))</code>, tu stai cercando una sostituzione che, quando applicata a entrambi i lati dell'equazione, li rende identici carattere per carattere. Montanari ha descritto questo algoritmo come una sequenza di trasformazioni su un insieme di equazioni non risolte, dove ogni trasformazione elimina progressivamente la complessità delle equazioni stesse, fino a quando non rimangono che due casi possibili, l'insieme di equazioni è stato trasformato in una forma risolta (che rappresenta una sostituzione valida), oppure ad un certo punto durante il processo di trasformazione si incontra una contraddizione. Ecco come funziona, grosso modo, in pseudocodice che non è veramente pseudocodice ma che si fa capire più o meno:</p>
+<div class="highlight"><pre><span></span>UNIFY(equazioni, sostituzione_attuale):
+  se equazioni è vuoto:
+    ritorna sostituzione_attuale
+
+  seleziona un'equazione E dalle equazioni
+  rimuovi E da equazioni
+
+  applica decomposizione a E:
+    se E è della forma costante = costante e sono uguali:
+      continua con il resto
+
+    se E è della forma f(t1, ..., tn) = f(s1, ..., sn):
+      sostituisci E con le equazioni t1=s1, ..., tn=sn
+      ricorsione su equazioni aggiornate
+
+    se E è della forma X = t dove X è una variabile e t è un termine:
+      applica il "occur check" (controlla che X non compaia in t):
+        se X non compare in t:
+          aggiungi X-&gt;t alla sostituzione
+          applica questa sostituzione a tutte le altre equazioni
+          ricorsione su equazioni aggiornate
+        se X compare in t:
+          fallisci (unificazione impossibile)
+
+    se E è una contraddizione (costanti diverse, simboli diversi, etc):
+      fallisci
+</pre></div>
+<p>Questo algoritmo funziona riducendo la complessità del problema e infatti quando elimini un'equazione, il numero di variabili libere e non risolte diminuisce (o rimane stabile), e il numero di funzioni e costanti "dirette" in quelle equazioni tende a diminuire verso il punto in cui non rimane niente di interessante da fare se non dichiarare vittoria.</p>
+<p>Ma qui è le cose diventano strane, perché prima che Montanari descrivesse questo algoritmo doveva esserci <em>un'idea di base</em> che rendesse anche soltanto possibile pensare in questi termini, doveva esserci il concetto che, in qualche modo, fosse lecito e corretto (non solo computazionalmente ma logicamente) ridurre il numero di quantificatori esistenziali nel nostro problema di unificazione, doveva esserci il riconoscimento che le variabili universali "da fuori" (come X e Y nell'equazione <code>f(X, g(Y)) = f(a, g(b))</code>) potessero essere eliminate e sostituite da termini costruiti a partire dalle costanti e funzioni che sono già presenti nel problema, senza perdere la capacità di trovare tutte le possibili soluzioni.</p>
+<p>E quell'idea sarebbe? Quella è stata l'idea di Skolem.</p>
+<h2 id="intermmezzo-narrativo">Intermmezzo Narrativo</h2>
+<p>Prima di tuffarci nei profondità algebriche e semantiche di ciò che Skolem ha realizzato, permettetemi di offrire una metafora, una che, spero, non sia troppo fantasiosa per far infuriare i veri logici della sala, ma nemmeno eccessivamente semplice da risultare insulsa per coloro che stanno cercando di capire davvero cosa stia accadendo in questa storia.</p>
+<p>Immaginiamo uno chef, ma uno che ha studiato matematica da giovane prima di dedicarsi alla cucina, uno di quelli che ha una strana ossessione per la struttura e per il principio sottostante le cose, che presenta un piatto a un critico gastronomico estremamente esigente.</p>
+<p>Il critico guarda il piatto e chiede: "E questo cos'è?"</p>
+<p>Lo chef risponde: "È <strong>Skolemödelöv al sugo di Unificazione con riduzione di Complessità mediante Eliminazione Sistematica di Variabili Universali Attraverso Istanziazione con Funzioni Sintatticamente Costruite Dall'Ambiente Circostante</strong>."</p>
+<p>Il critico fa una smorfia stranito dal nome lunghissimo e incomprensibile.</p>
+<p>Lo chef continua: "Vede, il piatto è costruito usando solo gli ingredienti che che avevo già pronti sul banco in cucina, tutto a Km 0, ho preso quello che c'era, l'ho reinterpretato, questa è la magia del piatto, non aggiungere ingredienti nuovi, ma nel capire che gli ingredienti che hai già a disposizione possono essere usati in modi così intelligenti da creare qualcosa che sembra completamente nuovo.</p>
+<p>Il critico, ancora confuso, ordina un'altra birra.</p>
+<p>Lo chef, indeterrito, continua: "Quello che ho fatto è preso un problema che sembrava richiedere di considerare <em>tutti i possibili infiniti mondi</em> in cui le variabili universali potessero essere istanziate, e l'ho ridotto a considerare soltanto un <em>singolo mondo</em> costruito usando appena gli ingredienti che avevo già, un mondo di Herbrand, lo chiamiamo, in onore di Jacques Herbrand, che è quello che ha scoperto questo trucco decenni dopo Skolem ma non sapeva che Skolem l'aveva già fatto, e in questo mondo minuscolo, ma sufficientemente ricco, è garantito che se una soluzione esista in qualunque altro mondo possibile, allora una soluzione esiste anche qui."</p>
+<p>Il critico incomincia a capire (o almeno, finge di capire abbastanza bene da non fare altre domande imbarazzanti).</p>
+<p>Lo chef sorride e sparisce in cucina.</p>
+<h2 id="atto-secondo-la-logica-si-trasforma">Atto Secondo: La Logica si Trasforma</h2>
+<p>Ma ora dobbiamo capire il contesto logico/filosofico in cui si trovava, e il modo in cui la comunità matematica dell'epoca stava cercando di capire il significato di quella strana creatura che era la <em>logica dei predicati</em>, quella che oggi chiamiamo logica del primo ordine e che è, praticamente, il linguaggio in cui si esprimono i computer quando cercano di ragionare su concetti astratti.</p>
+<p>Nei primi anni del ventesimo secolo, la logica matematica era ancora una cosa piuttosto nuova e piuttosto controversa, Frege aveva creato il suo sistema di notazione che nessuno riusciva a leggere, Russell e Whitehead stavano cercando di fondare la matematica su principi logici e stavano scoprendo paradossi terribili (come il famoso paradosso di Russell, che distrugge il concetto ingenuo di "insieme di tutti gli insiemi"), e in generale c'era una sensazione di essere su un terreno non ancora completamente mappato, dove ogni passo poteva portare a una rivelazione profonda o a un baratro logico. Skolem, che era una figura tranquilla e poco incline alla pubblicità (al contrario di certi suoi colleghi più rumorosi), stava riflettendo su una questione che potremmo esprimere così: </p>
+<p><strong>supponiamo di avere una affermazione logica che contiene sia variabili universali (il quantificatore per-ogni, ∀) che variabili esistenziali (il quantificatore esiste, ∃), come ad esempio "per ogni X, esiste un Y tale che P(X, Y)" (∀X ∃Y P(X, Y)), quando io cerco di dimostrare questa affermazione o di determinare se è vera in un particolare modello matematico, cosa stai effettivamente facendo?</strong></p>
+<p>Stai dicendo, pre ogni possibile valore che X potrebbe assumere, io devo trovare almeno un valore per Y che rende vera P(X, Y), ma qui c'è una cosa importantissima, il valore di Y che funziona per un particolare X potrebbe essere <em>completamente diverso</em> dal valore di Y che funziona per un altro X, Y è <em>dipendente</em> da X, Y è una <em>funzione</em> di X. Skolem ha realizzato che potevamo riformulare questa affermazione (sotto determinate condizioni) e al posto di dire "per ogni X, esiste un Y tale che P(X, Y)", si poteva dire "esiste una funzione f tale che per ogni X, P(X, f(X))", dove f è una <em>funzione di Skolem</em> (che in onore di Skolem è chiamata così) che cattura precisamente questa dipendenza. Quello che Skolem aveva realizzato era che era possibile <em>eliminare i quantificatori esistenziali</em> dalla sua formula (o almeno, poteva eliminarli dai quantificatori più interni, quelli che dipendono dai quantificatori universali) sostituendoli con funzioni che non erano <em>date in precedenza nel problema</em>, ma che <em>potevi assumere di esistere</em> senza cambiare il significato logico di quello che stavi cercando di provare. Questo significava che era posibile trasformare un problema logico complesso con molti quantificatori intrecciati in un problema più semplice con solo quantificatori universali (o addirittura nessun quantificatore se avevi già eliminato tutti gli esistenziali), e poi, avendo solo quantificatori universali, si potevano ignorare del tutto e semplicemente considerare tutti i possibili istanziamenti delle tue variabili usando le <em>costanti e funzioni che apparivano già nel problema</em>. Questa è l'essenza di quello che è diventato noto come il <strong>Principio di Skolem</strong> o <strong>Skolemizzazione</strong>.</p>
+<h2 id="atto-terzo-entra-in-scena-herbrand">Atto Terzo: Entra in scena Herbrand</h2>
+<p>E in che modo si realizz nella pratica il collegamento tra Skolem e Montanari, come cioè lo strumento concettuale che Skolem ha creato nel 1920 si traduca nell'algoritmo meccanico e pratico che Montanari ha descritto negli anni '70 per risolvere effettivamente i problemi di unificazione che si incontrano quando si scrive un type checker per un linguaggio di programmazione funzionale? Per capirlo dobbiamo introdurre il concetto di <strong>forma normale di Skolem</strong>, il formato canonico in cui si esprime una formula logica dopo aver applicato sistematicamente la trasformazione di Skolem, quindi dopo aver eliminato i quantificatori esistenziali e rimpiazzati con funzioni di Skolem, e dopo aver riorganizzato il tutto in modo che rimangano solo quantificatori universali all'esterno (se rimangono quantificatori del tutto). Supponiamo di avere una cosa come <code>∀X ∃Y ∀Z ∃W P(X, Y, Z, W)</code>, che èpiuttosto complicata perché ha quantificatori che si alternano, il che rende il problema di determinare la sua soddisfacibilità (cioè, se esiste un'interpretazione del mondo che rende vera questa formula) estremamente difficile perché devi considerare la dipendenza di Y da X e la dipendenza di W sia da X che da Z. Bene, ora applichiamo la trasformazione di Skolem, il primo ∃Y dipende da ∀X, quindi lo rimpiazzi con una funzione <code>f(X)</code>, ottenendo <code>∀X ∀Z ∃W P(X, f(X), Z, W)</code>, poi il ∃W dipende sia da ∀X che da ∀Z (perché questi sono i quantificatori universali che rimangono all'esterno), quindi lo rimpiazzi con una funzione <code>g(X, Z)</code>, ottenendo infine <code>∀X ∀Z P(X, f(X), Z, g(X, Z))</code>.</p>
+<p>Ora una volta eliminati tutti i quantificatori esistenziali, la formula contiene solo variabili universali, il che significa che puoi ignorare i quantificatori universali e pensare solo al nucleo della formula (quella che viene chiamata la <em>clausola di Skolem</em>, nel nostro caso <code>P(X, f(X), Z, g(X, Z))</code>) come a una serie di vincoli che devono essere soddisfatti da qualunque istanziamento tu faccia delle variabili X e Z. E entra Montanari, infatti supponiamo di avere un'altra formula trasformata in forma normale di Skolem, diciamo <code>∀X' ∀Z' Q(X', f'(X'), Z', g'(X', Z'))</code>, e tu voglia determinare se queste due formule possono essere unificate, cioè se esiste un'assegnazione di valori alle variabili (e alle funzioni di Skolem, se necessario) che rende le due formule identiche o almeno coerenti fra loro, allora quello che stiamo effettivamente facendo è quello che Montanari ha descritto infatti stiamo prendendo le due formule, le stiamo trattando come termini (perché, nel linguaggio della logica, una formula è solo un termine costruito ricorsivamente usando simboli predicativi invece di simboli funzionali), e stiamo applicando la procedura di unificazione per determinare se esiste una sostituzione che le rende identiche. Ma c'è un pezzo mancante che completa il puzzle e che rende tutto questo computazionalmente pratico, il concetto di <strong>universo di Herbrand</strong>, che è una scoperta di Jacques Herbrand che ha costruito (involontariamente, potremmo dire, perché Herbrand non conosceva il lavoro di Skolem al momento) sopra le fondamenta che Skolem aveva gettato. L'universo di Herbrand di un insieme di formule è l'insieme di tutti i termini che puoi costruire usando le costanti e i simboli funzionali che appaiono già nelle formule stesse, senza introdurre niente di nuovo dal di fuori, è il mondo minimo in cui puoi interpretare le tue formule, il mondo in cui gli unici oggetti che esistono sono quelli che puoi nommare usando la sintassi del tuo problema. E se una formula logica è soddisfacibile (cioè, esiste almeno un mondo, una interpretazione, in cui è vera), allora è soddisfacibile anche nel suo universo di Herbrand, cioè, è soddisfacibile nel mondo minimo costruito usando solo gli ingredienti sintattici che aveva già a disposizione, non hai mai bisogno di comprare ingredienti nuovi dal mercato, quello che hai in cucina è sempre abbastanza...</p>
+<p>Questo è ciò che collega Skolem e Herbrand a Montanari, quando Montanari descrive il suo algoritmo di unificazione, sta implicitamente dicendo che la ricerca di una unificazione tra due termini può essere confinata al universo di Herbrand dei termini stessi, che le unificazioni che trovi usando il suo algoritmo sono le unicamente rilevanti, perché se una unificazione fosse possibile "nel grande mondo là fuori", allora una unificazione sarebbe possibile anche nel piccolo mondo costruito sintatticamente dal tuo problema.</p>
+<h2 id="atto-quarto-il-teorema-di-completezza">Atto Quarto: Il Teorema di Completezza</h2>
+<p>A questo punto, se sei ancora qui e stai cercando di seguire questo abisso di complessità letteraria e concettuale che ti ho teso davanti, probabilmente ti stai anche chiedendo come cavolo fai a sapere che tutto questo è corretto e che l'algoritmo di Montanari sia effettivamente in grado di trovare tutte le unificazioni che esistono. La risposta la troviamo codificata in una serie di teoremi che sono stati dimostrati nel corso degli ultimi cent'anni della logica matematica, che tutti insieme, formano una struttura teorica così robusta che potremmo quasi dire che abbiamo raggiunto un livello di certezza che raramente si incontra al di fuori della matematica pura, parlo del <strong>Teorema di Completezza di Gödel</strong>, della <strong>Correttezza e Completezza dell'Unificazione</strong>, e di una serie di altri risultati che insieme garantiscono che la strategia di Skolem, implementata tramite Montanari è fondamentalmente corretta dal punto di vista logico. Gödel, nel 1929, ha dimostrato che il sistema della logica del primo ordine è <strong>completo</strong>, nel senso che ogni formula che è logicamente valida (vera in tutti i modelli possibili) è provabile usando le regole di inferenza della logica stessa, oltre a essere il teorema più frainteso della storia implica che la logica del primo ordine non è troppo debole (lasciando sfuggire verità che non riesce a provare) e neanche troppo potente (provando cose che in realtà non sono vere). </p>
+<p>Collegato a questo c'è il fatto che se tu applicassi la trasformazione di Skolem a una formula logica, la formula risultante sarebbe equisoddisfacibile con l'originale, il che significa che la formula originale è soddisfacibile se e solo se la formula trasformata è soddisfacibile, e ciò significa che trasformare il problema iniziale non lo cambia dal punto di vista della sua risolvibilià.</p>
+<p>E poi, specificamente per l'unificazione, Martelli e Montanari hanno dimostrato (ed è qui che il nostro Montanari entra in scena come protagonista matematico e non solo come nome in un algoritmo) che l'algoritmo che porta il suo nome è <strong>corretto</strong> (ogni sostituzione che trova effettivamente unifica i termini) e <strong>completo</strong> (trova tutti i possibili unificatori, o più precisamente, trova l'unificatore più generale, dal quale tutti gli altri unificatori possono essere ottenuti per istanziazione), e che lo fa in tempo che è lineare rispetto alla dimensione dell'input se implementato correttamente (con qualche accorgimento sulla rappresentazione dei termini, come l'uso di directed acyclic graphs per evitare di copiare letteralmente interi sottoalberi di termini).</p>
+<h2 id="atto-quinto-dal-astratto-al-concreto-finalmente">Atto Quinto: Dal Astratto al Concreto (Finalmente)</h2>
+<p>Con alle spalle questo castello teorico bellissimo e complicato proviamo a scendere un pochino dal cielo della metafisica logica e a mostrare come tutto questo appare effettivamente quando stiamo scrivendo codice e quando stiamo costruendo problemi che devono essere risolti da macchine che seguono algoritmi come quelli di Montanari.</p>
+<p>Supponiamo che tu abbia un semplice programma Prolog (il linguaggio di programmazione logica più famoso, praticamente una incarnazione diretta di questi concetti):</p>
+<div class="highlight"><pre><span></span><span class="nf">padre</span><span class="p">(</span><span class="s s-Atom">giovanni</span><span class="p">,</span> <span class="s s-Atom">marco</span><span class="p">).</span>
+<span class="nf">padre</span><span class="p">(</span><span class="s s-Atom">marco</span><span class="p">,</span> <span class="s s-Atom">luca</span><span class="p">).</span>
+
+<span class="nf">nonno</span><span class="p">(</span><span class="nv">X</span><span class="p">,</span> <span class="nv">Z</span><span class="p">)</span> <span class="p">:-</span> <span class="nf">padre</span><span class="p">(</span><span class="nv">X</span><span class="p">,</span> <span class="nv">Y</span><span class="p">),</span> <span class="nf">padre</span><span class="p">(</span><span class="nv">Y</span><span class="p">,</span> <span class="nv">Z</span><span class="p">).</span>
+
+<span class="s s-Atom">?-</span> <span class="nf">nonno</span><span class="p">(</span><span class="s s-Atom">giovanni</span><span class="p">,</span> <span class="s s-Atom">luca</span><span class="p">).</span>
+</pre></div>
+<p>Quando tu poni questa query (domanda) a Prolog, il sistema traduce la query e le clausole in una forma logica, e poi applica la risoluzione, che è un metodo di provabilità che utilizza l'unificazione come suo passo centrale e fondamentale. Per provare <code>nonno(giovanni, luca)</code>, il sistema cerca una clausola che abbia <code>nonno</code> nella sua testa, trova la clausola <code>nonno(X, Z) :- padre(X, Y), padre(Y, Z)</code>, e poi deve unificare la query <code>nonno(giovanni, luca)</code> con la testa della clausola <code>nonno(X, Z)</code>.</p>
+<p>Applica l'algoritmo di unificazione:</p>
+<ul>
+<li>Deve rendere identici <code>nonno(giovanni, luca)</code> e <code>nonno(X, Z)</code></li>
+<li>Decompone: <code>giovanni = X</code>, <code>luca = Z</code></li>
+<li>Risultato: sostituzione <code>{X -&gt; giovanni, Z -&gt; luca}</code></li>
+</ul>
+<p>Adesso, il sistema applica questa sostituzione al corpo della clausola (il <code>:- padre(X, Y), padre(Y, Z)</code> diventa <code>:- padre(giovanni, Y), padre(Y, luca)</code>), ed ora deve provare due goal nuovi, <code>padre(giovanni, Y)</code> e <code>padre(Y, luca)</code>. Per il primo goal, unifica <code>padre(giovanni, Y)</code> con <code>padre(giovanni, marco)</code> ottenendo <code>{Y -&gt; marco}</code>, e applicando questa sostituzione al secondo goal, ottiene <code>padre(marco, luca)</code>, che unifica direttamente quibdi la query è vera.</p>
+<p>Skolem entra in scena quando il sistema Prolog si converte in forma normale clausale (clause normal form), che è una applicazione sistematica di trasformazione di Skolem, ogni quantificatore esistenziale che appare nel corpo di una clausola (cioè, ogni variabile che appare solo nel corpo e non nella testa) è implicitamente trasformato in una funzione di Skolem, il che permette al sistema di cercare unificazioni in modo completamente meccanico e senza dover esplicitamente ragionare su "quali valori potrebbe assumere questa variabile nel mondo pieno di possibilità".</p>
+<h2 id="atto-sesto-rose-fiori-e-occur-check">Atto Sesto: Rose, Fiori e occur check</h2>
+<p>Sperando che il piatto non vi abbia sconvolto troppo le papille gustative e vogliate finire il piatto vi anticipo che siamo a metà dell'opera, se arriverete alla fine ci sarà una gradita sorpresa. Ora torniamo a noi, dobbiamo dire che (e questo non dovrebbe sorprenderti dopo tutto quello che abbiamo già attraversato insieme), non tutto quello che abbiamo visto sia rose e fiori. Infatti nel mondo della unificazione e della Skolemizzazione, ci sono dettagli complicati e casi limite che richiedono attenzione per evitare di cadere in trappole logiche che possono portare a comportamenti inaspettati. Uno di questi dettagli è il cosiddetto <strong>occur check</strong> (controllo di occorrenza), che è una parte della procedura di unificazione di Montanari, ma che è anche una parte notoriamente problematica dal punto di vista della efficienza computazionale, il controllo di occorrenza serve a garantire che quando unifichiamo una variabile X con un termine t, assicuri che X non appaia dentro t, altrimenti finisci con strutture dati infinitamente ricorsive che non puoi nemmeno rappresentare in memoria e che rendono il tuo unificatore un oggetto logico non ben definito. Supponiamo, ad esempio, di cercare di unificare <code>X</code> con <code>f(X)</code>, senza il controllo di occorrenza, il sistema potrebbe assegnare <code>X -&gt; f(X)</code>, il che significherebbe che <code>X</code> è uguale a una funzione applicata a se stessa, <code>X = f(f(f(...)))</code> all'infinito, una struttura impossibile da rappresentare finita­mente, il controllo di occorrenza lo previene verificando che X non appaia nel lato destro dell'assegnazione prima di procedere. Tuttavia il controllo di occorrenza richiede di scandire l'intero termine per verificare se una variabile appaia da qualche parte, introducendo così un overhead al processo di unificazione, specialmente quando i termini sono grandi e complessi, per questo motivo, molti sistemi Prolog omettono il controllo di occorrenza per motivi di efficienza, accettando il rischio di generare strutture dati infinite scommettendo sul fatto che nella pratica questi casi non occorrono frequentemente (o che il programmatore è abbastanza intelligente da non generarli intenzionalmente).</p>
+<p>Inoltre l'algoritmo di Montanari, almeno classicamente, trova un unificatore (l'unificatore più generale, il MGU "most general unifier"), ma quando stai risolvendo un problema logico, spesso ti servono <em>tutti i possibili unificatori</em>, tutti i diversi modi in cui la unificazione potrebbe avvenire, questo è particolarmente critico in Prolog, dove il backtracking (cioè, il meccanismo di tornare indietro e provare alternative diverse quando una scelta non funziona) è fondamentale per l'esplorazione dello spazio di ricerca. Questo dettagli è il problema della <strong>ricerca di unificatori multipli</strong>. E poi c'è il problema della <strong>unificazione con vincoli</strong> (constraint unification), che è una estensione dell'unificazione classica dove al posto di semplici equazioni fra termini abbiamo vincoli più complessi e la ricerca di assegnazioni che soddisfano simultaneamente tutti questi vincoli diventa un problema molto più difficile che richiede algoritmi specializzati come la programmazione con vincoli (constraint programming).</p>
+<p>Ma forse il dettaglio che li batte tutti  è il problema della unificazione di ordine superiore che fa capolino quando i termini non sono costruiti solo usando variabili e simboli funzionali di primo ordine, ma possono contenere anche variabili che rappresentano <em>funzioni stesse</em>. Questo è il territorio della logica di ordine superiore, dove la complessità computazionale sale drammaticamente (il problema dell'unificazione di ordine superiore è indecidibile in generale e quindi non esiste un algoritmo generale che può determinare se due termini di ordine superiore sono unificabili per tutti i possibili input, anche se per certi sottoinsiemi il problema diventa decidibile con opportuni vincoli).</p>
+<h2 id="atto-settimo-un-atto-pratico">Atto Settimo: Un atto pratico</h2>
+<p>Abbiamo esplorato le complicazioni teoriche, permettimi di tornare a Montanari e di descrivere come il suo algoritmo è effettivamente implementato in un sistema pratico, quali sono le ottimizzazioni che rendono possibile fare unificazione velocemente anche su termini enormi, e come le intuizioni di Skolem si manifestano nel codice che gira su macchine moderni che probabilmente non sanno nemmeno chi è Skolem ma che lo usano comunque ogni giorno.</p>
+<p>Una implementazione consapevole dell'algoritmo di Montanari in uno pseudocodice leggermente più realistico (ma ancora fortemente semplificato per ragioni di leggibilità) potrebbe apparire così:</p>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">unify</span><span class="p">(</span><span class="n">term1</span><span class="p">,</span> <span class="n">term</span> <span class="mi">2</span><span class="p">,</span> <span class="n">substitution</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">  </span><span class="sd">"""</span>
+<span class="sd">  Implementazione dell'algoritmo di unificazione di Montanari.</span>
+<span class="sd">  Ritorna una sostituzione (dizionario) che unifica i due termini,</span>
+<span class="sd">  o None se l'unificazione è impossibile.</span>
+<span class="sd">  """</span>
+  <span class="k">if</span> <span class="n">substitution</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">substitution</span> <span class="o">=</span> <span class="p">{}</span>
+
+  <span class="c1"># Applica la sostituzione attuale a entrambi i termini</span>
+  <span class="n">term1</span> <span class="o">=</span> <span class="n">apply_substitution</span><span class="p">(</span><span class="n">term1</span><span class="p">,</span> <span class="n">substitution</span><span class="p">)</span>
+  <span class="n">term2</span> <span class="o">=</span> <span class="n">apply_substitution</span><span class="p">(</span><span class="n">term2</span><span class="p">,</span> <span class="n">substitution</span><span class="p">)</span>
+
+  <span class="c1"># Base case: i termini sono già identici</span>
+  <span class="k">if</span> <span class="n">term1</span> <span class="o">==</span> <span class="n">term2</span><span class="p">:</span>
+    <span class="k">return</span> <span class="n">substitution</span>
+
+  <span class="c1"># Se term1 è una variabile</span>
+  <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">term1</span><span class="p">,</span> <span class="n">Variable</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">occurs_check</span><span class="p">(</span><span class="n">term1</span><span class="p">,</span> <span class="n">term2</span><span class="p">):</span>
+      <span class="k">return</span> <span class="kc">None</span>  <span class="c1"># Fallimento: X non può unificarsi con f(X)</span>
+    <span class="n">substitution</span><span class="p">[</span><span class="n">term1</span><span class="p">]</span> <span class="o">=</span> <span class="n">term2</span>
+    <span class="k">return</span> <span class="n">substitution</span>
+
+  <span class="c1"># Se term2 è una variabile</span>
+  <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">term2</span><span class="p">,</span> <span class="n">Variable</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">occurs_check</span><span class="p">(</span><span class="n">term2</span><span class="p">,</span> <span class="n">term1</span><span class="p">):</span>
+      <span class="k">return</span> <span class="kc">None</span>
+    <span class="n">substitution</span><span class="p">[</span><span class="n">term2</span><span class="p">]</span> <span class="o">=</span> <span class="n">term1</span>
+    <span class="k">return</span> <span class="n">substitution</span>
+
+  <span class="c1"># Se entrambi sono termini composti</span>
+  <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">term1</span><span class="p">,</span> <span class="n">Compound</span><span class="p">)</span> <span class="ow">and</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">term2</span><span class="p">,</span> <span class="n">Compound</span><span class="p">):</span>
+    <span class="c1"># Devono avere lo stesso funtore e la stessa arità</span>
+    <span class="k">if</span> <span class="n">term1</span><span class="o">.</span><span class="n">functor</span> <span class="o">!=</span> <span class="n">term2</span><span class="o">.</span><span class="n">functor</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="n">term1</span><span class="o">.</span><span class="n">args</span><span class="p">)</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span><span class="n">term2</span><span class="o">.</span><span class="n">args</span><span class="p">):</span>
+      <span class="k">return</span> <span class="kc">None</span>  <span class="c1"># Fallimento: f(...) non unifica con g(...)</span>
+
+    <span class="c1"># Unifica ricorsivamente gli argomenti</span>
+    <span class="k">for</span> <span class="n">arg1</span><span class="p">,</span> <span class="n">arg2</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">term1</span><span class="o">.</span><span class="n">args</span><span class="p">,</span> <span class="n">term2</span><span class="o">.</span><span class="n">args</span><span class="p">):</span>
+      <span class="n">substitution</span> <span class="o">=</span> <span class="n">unify</span><span class="p">(</span><span class="n">arg1</span><span class="p">,</span> <span class="n">arg2</span><span class="p">,</span> <span class="n">substitution</span><span class="p">)</span>
+      <span class="k">if</span> <span class="n">substitution</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="k">return</span> <span class="n">substitution</span>
+
+  <span class="c1"># Se uno è una costante e l'altro no, fallimento</span>
+  <span class="k">return</span> <span class="kc">None</span>
+</pre></div>
+<p>Naturalmente una implementazione reale in un sistema Prolog professionale è molto più sofisticata, ad esempio, invece di rappresentare i termini come strutture dati ricorsive che richiedono allocazione dinamica di memoria per ogni sottotermine, molti sistemi utilizzano una rappresentazione con indici o una rappresentazione con DAG (directed acyclic graphs) dove i sottoalberi comuni sono condivisi, riducendo così la memoria necessaria e accelerando le operazioni di copia e di applicazione di sostituzioni. Un'altra ottimizzazione è il cosiddetto <strong>structure sharing</strong> dove due termini che condividono sottoalberi comuni (cosa che è frequente quando stai facendo unificazione ripetuta), invece di copiare e duplicare questi sottoalberi, il sistema mantiene semplicemente puntatori a una rappresentazione condivisa riducendo l'uso della memoria e accelerando anche il processo di unificazione perché non devi copiare sottoalberi che rimangono invariati. E poi c'è il fast occur check, che è una versione ottimizzata del controllo di occorrenza che utilizza tecniche di graph traversal intelligenti e caching per evitare di scandore ripetutamente gli stessi sottoalberi, in molti casi, il controllo di occorrenza può essere eliminato completamente o differito fino a un momento successivo quando il costo di verificarlo è ammortizzato su più operazioni. Ma quella che rende possibile usare l'unificazione in applicazioni pratiche ad alta prestazione, p l'<strong>indexing del primo argomento</strong> che è una tecnica dove il sistema Prolog, quando deve trovare clausole che potrebbero unificarsi con una query, non scandisce linearmente tutte le clausole, ma invece mantiene una tabella di hash (o una struttura simile) che organizza le clausole in base al funtore del primo argomento del predicato così se cerchi unificazioni con il predicato <code>padre(giovanni, X)</code>, il sistema non deve nemmeno guardare alle clausole che iniziano con <code>padre(marco, ...)</code>, perché il primo argomento è diverso e non potrebbe unificarsi, quindi salta direttamente alle clausole rilevanti passando da una ricerca di candidati da O(n) (dove n è il numero totale di clausole) a O(1) in media (dove il tempo dipende dalla distribuzione del hash), il che rende possibile avere basi di dati logiche con milioni di fatti e ancora ottenere prestazioni di query ragionevoli.</p>
+<h2 id="atto-ottavo-oltre-la-storia">Atto Ottavo: Oltre la storia</h2>
+<p>E a questo punto ci tocca fare un salto verso qualcosa che probabilmente è più familiare ai programmatori moderni, un campo dove la Skolemizzazione e l'unificazione giocano un ruolo altrettanto centrale ma molto meno visibile, nascosto dietro il sipario dell'inference del tipo (type inference). Questo è un territorio affascinante e complesso della programmazione con sistemi di tipo sofisticati, come quelli che si possono trovare in Haskell, OCaml e nei moderni type checker di TypeScript e Scala.</p>
+<p>Supponiamo, in Haskell, di scrivere qualcosa come questo:</p>
+<div class="highlight"><pre><span></span><span class="nf">map</span><span class="w"> </span><span class="n">f</span><span class="w"> </span><span class="kt">[]</span><span class="w"> </span><span class="ow">=</span><span class="w"> </span><span class="kt">[]</span>
+<span class="nf">map</span><span class="w"> </span><span class="n">f</span><span class="w"> </span><span class="p">(</span><span class="n">x</span><span class="kt">:</span><span class="n">xs</span><span class="p">)</span><span class="w"> </span><span class="ow">=</span><span class="w"> </span><span class="n">f</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="kt">:</span><span class="w"> </span><span class="n">map</span><span class="w"> </span><span class="n">f</span><span class="w"> </span><span class="n">xs</span>
+</pre></div>
+<p>Quando il compilatore Haskell vede questa funzione, non ha informazioni di tipo esplicite (tu non hai scritto il tipo di <code>map</code>, il tipo di <code>f</code>, il tipo di <code>x</code>, niente, il compilatore deve dedurlo da solo), ma il compilatore Haskell è intelligente e risce a dedurre automaticamente il tipo di questa funzione, determinando che <code>map</code> ha tipo <code>(a -&gt; b) -&gt; [a] -&gt; [b]</code>, così "una funzione che prende una funzione da <code>a</code> a <code>b</code> e una lista di <code>a</code>, e ritorna una lista di <code>b</code>". MA come fa il compilatore a dedurre tutto questo? Lo fa attraverso un processo che è fondamentalmente  una unificazione di tipo, che è una applicazione diretta dell'algoritmo di Montanari applicato ai tipi invece che ai termini logici generici. Il compilatore, quando vede la prima clausola <code>map f [] = []</code>, deduce che il risultato quando la lista è vuota deve essere una lista (perché ritorna <code>[]</code>, che è una lista vuota di qualche tipo), quindi il tipo di ritorno deve essere una lista di qualche tipo, diciamo <code>[b]</code> (dove <code>b</code> è una variabile di tipo sconosciuta).</p>
+<p>All'arrivo della seconda clausola <code>map f (x:xs) = f x : map f xs</code>, il compilatore nota che il pattern matching richiede che il secondo argomento sia una lista non vuota (è della forma <code>(x:xs)</code>, un costruttore di lista con testa e coda), il che significa che il secondo argomento ha tipo <code>[a]</code> per qualche tipo <code>a</code>, la testa <code>x</code> ha tipo <code>a</code>, e la coda <code>xs</code> ha tipo <code>[a]</code>. Poi arriva il risultato è <code>f x : map f xs</code>, e quindi il risultato è una lista costruita applicando <code>f</code> a <code>x</code> (quindi <code>f x</code> deve avere tipo <code>b</code>, il tipo degli elementi della lista risultato) e prepending questo a <code>map f xs</code> (il ricorsivo del risultato), di conseguenza <code>map f xs</code> deve avere tipo <code>[b]</code>. Ora il compilatore deve unificare queste informazioni e cosa fa? Il primo parametro <code>f</code> è una funzione che viene applicata a <code>x</code> (di tipo <code>a</code>), producendo qualcosa di tipo <code>b</code>, quindi <code>f</code> deve avere tipo <code>a -&gt; b</code>, e il tipo complessivo di <code>map</code> deve quindi essere <code>(a -&gt; b) -&gt; [a] -&gt; [b]</code>.</p>
+<p>Tutto questo processo è interamente baaato sull'algoritmo di unificazione, quello che Montanari ha descritto, con Skolem implicitamente dietro le quinte ogni volta che il compilatore decide di introdurre una variabile di tipo fresca per rappresentare un tipo sconosciuto che sarà determinato successivamente attraverso il processo di unificazione. E il compilatore non ha bisogno di esplorare "tutti i mondi possibili dei tipi", ma grazie al principio di Skolem e al fatto che si sta lavorando nell'universo di Herbrand dei tipi (l'insieme di tutti i tipi che possono essere costruiti usando i costruttori di tipo e le variabili di tipo che appaiono nel programma), il compilatore sa che se un'unificazione di tipo è possibile in generale, allora è possibile all'interno di questo universo limitato, il che rende il processo calcolabile in tempo ragionevole (almeno per linguaggi senza universi polimorfici di ordine infinito). Sistemi di type inference moderni come quello di Hindley-Milner (su cui si basa Haskell) e le sue estensioni (come il sistema di tipi di Scala con i suoi bounded quantifiers e i suoi variance annotations) sono tutti stati costruiti su questi principi.</p>
+<h2 id="atto-nono-problemi-e-regessioni-infinite">Atto Nono: PRoblemi e Regessioni infinite</h2>
+<p>Uno degli aspetti problematici riguarda il problema della <strong>unificazione con disequazioni</strong> dove invece di avere solo equazioni che devono essere soddisfatte (X = Y), abbiamo anche disequazioni e questa combinazione crea problemi che non sono completamente risolti nemmeno oggi poiché mentre l'unificazione con sole equazioni è un problema risolvibile meccanicamente, l'aggiungere disequazioni trasforma il problema in qualcosa dove le soluzioni non possono più essere rappresentate come semplici sostituzioni, ma devono essere rappresentate come insiemi (potenzialmente infiniti) di sostituzioni che soddisfano taluni vincoli di disequazione. Un altro aspetto patologico è il problema della <strong>unificazione modulo teorie equazionali</strong>, in questo caso le nostre equazioni devono essere considerate modulo una teoria equazionale, ad esempio, se abbiamo che <code>f(X, Y) = f(Y, X)</code> (l'operazione f è commutativa), allora <code>f(a, b)</code> e <code>f(b, a)</code> dovrebbero essere considerate uguali (unificabili), anche se sintatticamente sono diverse, determinare se due termini sono unificabili modulo una teoria equazionale diventa un problema che è dipendente dalla specifica teoria in modo forte, e per molte teorie il problema è prorpio indecidibile. E poi c'è il territorio completamente folle e affascinante della <strong>unificazione in frammenti di ordine superiore</strong>, qui tu, si proprio tu, hai la logica di ordine superiore che è espressiva quanto il calcolo lambda, ma con certe restrizioni che rendono l'unificazione decidibile. Il sistema di tipi di Scala con i suoi type parameters varianti e controvarianti, per esempio, sta implicitamente facendo una forma di unificazione di ordine superiore quando risolve i vincoli di tipo, e il fatto che il type checker di Scala talvolta abbia performance terribili su certi input dipende dalla complessità intrinseca di questi problemi di unificazione di ordine superiore che sta tentando di risolvere.</p>
+<p>E poi c'è il più frustrante di tutti la non terminazione della unificazione che appare quando l'algoritmo di unificazione, nel tentare di risolvere un certo insieme di equazioni, entra in un ciclo infinito e non ritorna mai con una risposta. Questo non succede nel classico algoritmo di Montanari per la unificazione di primo ordine (perché il processo di riduzione delle equazioni termina sempre in un numero finito di passi), ma succede nelle estensioni dell'algoritmo che abbiamo appena visto. Un esempio classico di non-terminazione è il cosiddetto <strong>infinite regress</strong> in constraint solving, dove tu hai un insieme di vincoli che, ogni volta che tenti di risolverli, generano nuovi vincoli che, quando tenti di risolverli a loro volta, generano altri nuovi vincoli, e così via all'infinito. E il povero type checker di Haskell può a volte soffrire di questo problema se scrivi programmi sufficientemente complicati con istanze di typeclass che si rinforzano ricorsivamente (le cosiddette "overlapping instances").</p>
+<h2 id="atto-decimo-il-tendone-sta-chiudendo">Atto Decimo: Il tendone sta chiudendo</h2>
+<p>Credo che il significato più profondo di tutto questo viaggio sia che Skolem ha mostrato che è possibile confinare la tua ricerca a un universo minuscolo, costruito interamente dalla sintassi del problema stesso, e essere ancora sicuro che se una soluzione esiste nell'universo grande infinito là fuori, allora una soluzione esiste anche in questo piccolo universo finito che abbiamo creato da zero partendo dai nostri ingredienti. Una lezione profonda sull'economia del pensiero e sulla parsimonia della ricerca, sulla possibilità che gli umani (e, per estensione, le macchine) abbiano di risolvere problemi complessi non attraverso l'esplorazione esaustiva di tutte le possibilità (cosa che sarebbe computazionalmente impossibile per qualunque problema interessante), ma attraverso la scoperta di principi strutturali che permettono di confinare la ricerca a uno spazio più piccolo dove comunque tutte le soluzioni rilevanti possono essere trovate. Montanari, poi, ha preso questa interpretazione filosofica di Skolem e l'ha trasformata in un algoritmo pratico, che era il passo necessario per rendere la logica computazionale una realtà invece di una astrazione filosofica.</p>
+<p>E infine, le generazioni successive di ricercatori che hanno esteso l'unificazione in mille direzioni diverse, che hanno preso queste fondamenta e le hanno trasformate in strumenti che usiamo tutti i giorni senza renderci conto che stiamo siamo sulle spalle di giganti che hanno riflettuto su questi problemi decenni prima che i computer moderni anche esistessero. Questo è un pezzatto dell'univero nascosto che c'è dietro l'uso quotidiano del computer e tu che stai leggendo, implicitamente, stai usando, beneficiando di intuizioni che risalgono a centocinquanta anni di riflessione sulla natura della logica e della computazione.</p>
+<h2 id="conclusione-aperta">Conclusione Aperta</h2>
+<p>E adesso? Ci sarebbe moltissimo da dire, ma tanto, ma è ora che il nostro cuoco vada in pausa pranzo dopo aver spiegato al critico gastronomico (che ha perso conoscenza circa tre atti fa, ma che supponiamo continui a leggere nel suo stato di incoscienza) come l'arte di cucinare e l'arte della logica computazionale siano in realtà molto simili e in entrambi i casi, quello che si fa quando si prepara questo piatto è prendere ingredienti semplici, applicare principi sofisticati, e produrre qualcosa che è maggiore della somma delle sue parti, un piatto bello e costruito con la massima economia di mezzi, utilizzando quello che serve e nulla di più.</p>
+<p>Skolem era il cuoco che ha capito che non hai bisogno di importare ingredienti esotici da lontano, quello che abbiamo sul tavolo in cucina è abbastanza, se lo sai usare correttamente mentre la ricetta per il nostro piatto l'ha scritta Montanari, passo dopo passo, in modo che chiunque (o qualunque macchina) potesse seguirla e ottenere sempre il medesimo risultato meraviglioso. E tu, lettore che sei arrivato fino a qui, sei il critico che spero abbia apprezzato il piatto e che ha compreso che il nome strano e lunghissimo che aveva era una parte essenziale della sua presentazione e speriamo che tu possa andare via con la consapevolezza che a volte le cose più importanti sono anche le cose più nascoste, quelle che lavorano dietro le quinte senza ricevere alcun riconoscimento e che nonostante tutto questo rendono possibile tutto il resto. Adesso, vi accompagno alla porta, il pasto lo offro io come vi avevo anticipato parlando di gradita sorpresa, non per niente il testo è in Creative Common. E' stato un pasto complicato ma Skolem e Montanari hanno molti altri piatti da servire quindi continua a cercare nuove ricette, ti assicuro che scoprirai un universo meraviglioso <strong><em>dove il pensier si perde</em></strong>. E icorda che molto di quello che fai quotidinamente con il tuo computer o smartphone è possibile grazie a un uomo tranquillo di nome Thoralf Skolem che, quasi centocinquanta anni fa ha avuto un'idea che ha permesso al suo nome di continuare a vivere negli algoritmi che girano su miliardi di macchine in tutto il mondo, anche se la maggior parte delle persone non ha la più pallida idea di chi sia stato. E con lui ci sono Montanari, Herbrand, Martelli e tanti altri. </p>
+<p>E con questo, il sipario cala.</p>
+<hr/>
+<p>**Fine del Documento.. Almeno della parte che riesce a stare entro limiti ragionevoli per un readme GitHub iniziato ieri notte e finito di scrivere in pausa pranzo. <em>Tra l'altro manca un po' di bibliografia lo so, ma non mi andava di farmela generare dalla AI quindi la scrivo quando ho tempo.</em></p>
+<hr/>
+<h1 id="licenza-it-en">📜 <strong>Licenza (IT + EN)</strong></h1>
+<h2 id="italiano">🇮🇹 <strong>Italiano</strong></h2>
+<p>Questo documento è rilasciato sotto licenza <strong>Creative Commons CC BY‑NC‑ND 4.0</strong>.<br/>
+È consentita la <strong>condivisione</strong> del testo, a condizione che:</p>
+<ul>
+<li>venga fornita <strong>attribuzione</strong> all’autore;  </li>
+<li>non venga effettuato <strong>alcun uso commerciale</strong>;  </li>
+<li>il contenuto non venga <strong>modificato</strong>, <strong>adattato</strong>, <strong>remixato</strong> o trasformato in alcun modo.</li>
+</ul>
+<p><strong>Eccezione per la traduzione:</strong> In deroga alla clausola <em>ND (NoDerivatives)</em>, è <strong>espressamente consentita la traduzione integrale</strong> del documento, purché:</p>
+<ul>
+<li>la traduzione sia <strong>fedele</strong> al testo originale;  </li>
+<li>venga mantenuta l’<strong>attribuzione</strong> all’autore;  </li>
+<li>non venga effettuato <strong>alcun uso commerciale</strong>;  </li>
+<li>sia chiaramente indicato che si tratta di una <strong>traduzione autorizzata</strong>.</li>
+</ul>
+<p>Qualsiasi altra forma di modifica o opera derivata non è permessa.</p>
+<hr/>
+<h2 id="english">🇬🇧 <strong>English</strong></h2>
+<p>This document is licensed under the <strong>Creative Commons CC BY‑NC‑ND 4.0</strong> license.<br/>
+You may <strong>share</strong> the text provided that:</p>
+<ul>
+<li>proper <strong>attribution</strong> is given to the author;  </li>
+<li>no <strong>commercial use</strong> is made;  </li>
+<li>the content is not <strong>modified</strong>, <strong>adapted</strong>, <strong>remixed</strong>, or transformed in any way.</li>
+</ul>
+<p><strong>Translation Exception</strong>: As an explicit exception to the <em>ND (NoDerivatives)</em> clause, <strong>full and faithful translations</strong> of this document are permitted, provided that:</p>
+<ul>
+<li>the translation remains <strong>faithful</strong> to the original text;  </li>
+<li>proper <strong>attribution</strong> to the author is maintained;  </li>
+<li>no <strong>commercial use</strong> is made;  </li>
+<li>it is clearly stated that the work is an <strong>authorized translation</strong>.</li>
+</ul>
+<p>Any other form of modification or derivative work is not allowed.</p>
+<hr/>
+        </article>
+        
+        <footer>Generato il 11/06/2026 14:26:14 — <a href="https://github.com/FabioFGBuono/Dieci-Atti-Unificanti" target="_blank" rel="noopener noreferrer">Dieci-Atti-Unificanti su GitHub</a></footer>
+    </div>
+
+    <!-- Toggle button -->
+    <button id="theme-toggle"
+            aria-label="Cambia tema"
+            title="Tema GitHub">&#x25D1;</button>
+
+    <!-- Script toggle: il button esiste già qui, nessun DOMContentLoaded necessario -->
+    <script>(function(){
+  var KEY    = 'gh-readme-theme';
+  var themes = ['github','custom'];
+  var icons  = {github:'\u25D1', custom:'\u2736'};
+  var labels = {github:'Tema GitHub', custom:'Tema Custom'};
+
+  function applyTheme(t) {
+    document.documentElement.className = 'theme-' + t;
+    document.body.classList.toggle('diag-accent', t === 'custom');
+    var hero = document.getElementById('hero-avatar');
+    if (hero) hero.style.display = (t === 'custom') ? 'flex' : 'none';
+    var btn  = document.getElementById('theme-toggle');
+    if (btn) { btn.textContent = icons[t]; btn.title = labels[t]; }
+  }
+
+  var saved = localStorage.getItem(KEY) || 'github';
+  applyTheme(saved);
+
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function() {
+      var cur  = document.documentElement.className.replace('theme-', '');
+      var next = themes[(themes.indexOf(cur) + 1) % themes.length];
+      localStorage.setItem(KEY, next);
+      applyTheme(next);
+    });
+  }
+})();</script>
+</body>
+</html>
